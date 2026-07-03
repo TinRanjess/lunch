@@ -1,4 +1,4 @@
-# GuardRail
+# lunch
 
 We will be going over how to use ZEIT.it to deploy our applications.  ZEIT is a hosting service that provides us with a command line interface (cli) that we will use to manage our deployments.  Much like we use git to manage our repository histroy.
 
